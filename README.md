@@ -9,8 +9,8 @@ This repository holds Quarry's **releases** only; the source is private.
 
 Download the latest version from [Releases](https://github.com/shamanovskyi/quarry-releases/releases/latest):
 
-- **Windows**: `quarry-installer.exe`. It installs for your user only
-  (`%LOCALAPPDATA%\Programs\Quarry`) and needs no admin rights.
+- **Windows**: `quarry-installer.exe`. It installs into `Program Files\Quarry` for all users of the PC,
+  so Windows asks for admin rights (UAC), and again for each update.
 - **macOS**: `quarry-installer.dmg` (Apple silicon and Intel). Open it and drag Quarry to Applications.
 
 ## Updates
